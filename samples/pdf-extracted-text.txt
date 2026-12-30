@@ -1,0 +1,38 @@
+Spring 2027
+Ocean Acoustics	PHYS 287 AL1	4.0	48213
+01/19/2027 - 05/05/2027
+Monday, Wednesday, Friday
+09 : 00 AM - 09 : 50 AM
+Urbana-Champaign, Loomis Laboratory, 141
+Lindqvist, Mara
+Ocean Acoustics	PHYS 287 ADC	0.0	48230
+01/19/2027 - 05/05/2027
+Wednesday
+03 : 00 PM - 03 : 50 PM
+Urbana-Champaign, Loomis Laboratory, 222
+Data Stories with Python	STAT 233 AL2	3.0	59902
+01/19/2027 - 05/05/2027
+Tuesday, Thursday
+12 : 30 PM - 01 : 45 PM
+Urbana-Champaign, Lincoln Hall, 1000
+Okafor, Bea
+Tran, Will
+Robot Kitchen Lab	ECE 196 AB1	3.0	37418
+01/19/2027 - 05/05/2027
+Tuesday
+10 : 00 AM - 10 : 50 AM
+Urbana-Champaign, Electrical & Computer Eng Bldg, 1013
+01/19/2027 - 05/05/2027
+Thursday
+02 : 00 PM - 04 : 50 PM
+Urbana-Champaign, Electrical & Computer Eng Bldg, 1015
+Vasquez, Rosa
+History of Board Games	HIST 142 ONL	3.0	70455
+01/19/2027 - 05/05/2027
+Brennan, Oscar
+Mindful Running	KIN 118 B	1.0	66310
+03/22/2027 - 05/05/2027
+Monday, Wednesday
+07 : 00 AM - 07 : 50 AM
+Urbana-Champaign, Campus Recreation Center East, 101
+Haddad, Sami

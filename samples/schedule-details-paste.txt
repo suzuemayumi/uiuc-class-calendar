@@ -1,0 +1,155 @@
+View Registration Information
+Look up a Schedule
+Term: Spring 2027
+
+Class Schedule for Spring 2027
+Title	Details	Hours	CRN	Schedule Type	Grade Mode	Level	Part of Term	Campus	Date	Status
+Ocean Acoustics	PHYS 287, AL1	4	48213	Lecture	Standard Letter	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	**Web Registered**
+Ocean Acoustics	PHYS 287, ADC	0	48230	Laboratory-Discussion	Standard Letter	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	**Web Registered**
+Data Stories with Python	STAT 233, AL2	4	59902	Lecture	Standard Letter	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	**Web Registered**
+Data Stories with Python	STAT 233, AD2	0	59917	Discussion/Recitation	Standard Letter	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	**Web Registered**
+History of Board Games	HIST 142, C4	4	70455	Lecture-Discussion	Standard Letter	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	**Web Registered**
+Paper Airplane Design	ENG 187, OL1	0	37418	Online	Credit/No Credit	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	**Web Registered**
+Mindful Running	KIN 118, AL1	4	66310	Lecture	Standard Letter	Undergrad - Urbana-Champaign	1	Urbana-Champaign	11/02/2026	Web Dropped
+Records: 7
+
+    Schedule
+    Schedule Details
+
+Class Schedule for Spring 2027
+Ocean Acoustics | Physics 287 Section AL1 | Class Begin: 01/19/2027 | Class End: 05/05/2027
+Registered
+01/19/2027 -- 05/05/2027
+Monday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   10:00 AM - 10:50 AM Type: Lecture Location: Urbana-Champaign Building: Siebel Center for Comp Sci Room: 1404
+01/19/2027 -- 05/05/2027
+Wednesday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   10:00 AM - 10:50 AM Type: Lecture Location: Urbana-Champaign Building: Siebel Center for Comp Sci Room: 1404
+01/19/2027 -- 05/05/2027
+Friday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   10:00 AM - 10:50 AM Type: Lecture Location: Urbana-Champaign Building: Siebel Center for Comp Sci Room: 1404
+Instructor: Lindqvist, Mara (Primary)
+CRN: 48213
+Ocean Acoustics | Physics 287 Section ADC | Class Begin: 01/19/2027 | Class End: 05/05/2027
+Registered
+01/19/2027 -- 05/05/2027
+Thursday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   04:00 PM - 05:50 PM Type: Laboratory-Discussion Location: Urbana-Champaign Building: Siebel Center for Comp Sci Room: 0218
+No specified Instructor
+CRN: 48230
+Data Stories with Python | Statistics 233 Section AL2 | Class Begin: 01/19/2027 | Class End: 05/05/2027
+Registered
+01/19/2027 -- 05/05/2027
+Tuesday,Thursday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   09:30 AM - 10:50 AM Type: Lecture Location: Urbana-Champaign Building: Altgeld Hall Room: 314
+Instructor: Okafor, Bea (Primary)
+CRN: 59902
+Data Stories with Python | Statistics 233 Section AD2 | Class Begin: 01/19/2027 | Class End: 05/05/2027
+Registered
+01/19/2027 -- 05/05/2027
+Wednesday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   01:00 PM - 01:50 PM Type: Discussion/Recitation Location: Urbana-Champaign Building: Altgeld Hall Room: 145
+Instructor: Tran, Will (Primary)
+CRN: 59917
+History of Board Games | History 142 Section C4 | Class Begin: 01/19/2027 | Class End: 05/05/2027
+Registered
+01/19/2027 -- 05/05/2027
+Monday,Wednesday,Friday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   11:00 AM - 11:50 AM Type: Lecture-Discussion Location: Urbana-Champaign Building: English Building Room: 108
+Instructor: Brennan, Oscar (Primary)
+CRN: 70455
+Paper Airplane Design | Engineering 187 Section OL1 | Class Begin: 01/19/2027 | Class End: 03/12/2027
+Registered
+01/19/2027 -- 03/12/2027
+
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   Type: Online Location: Online Building: None Room: None
+No specified Instructor
+CRN: 37418
+Mindful Running | Kinesiology 118 Section AL1 | Class Begin: 01/19/2027 | Class End: 05/05/2027
+Web Dropped
+01/19/2027 -- 05/05/2027
+Tuesday,Thursday
+
+    S
+    M
+    T
+    W
+    T
+    F
+    S
+
+   02:00 PM - 03:15 PM Type: Lecture Location: Urbana-Champaign Building: Lincoln Hall Room: 1092
+Instructor: Haddad, Sami (Primary)
+CRN: 66310
